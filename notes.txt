@@ -1,0 +1,1 @@
+The project is maintained using Git version control.
