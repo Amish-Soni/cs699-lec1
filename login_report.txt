@@ -1,4 +1,5 @@
 USER LOGIN REPORT
+=================
 Currently Logged-in Users:
 amish    pts/1        2026-08-18 19:06
 Number of Logged-in Users:
