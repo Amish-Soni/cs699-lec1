@@ -1,0 +1,26 @@
+USER LOGIN REPORT
+Currently Logged-in Users:
+amish    pts/1        2026-08-18 19:06
+Number of Logged-in Users:
+1
+Checking User: amish
+Status: amish is currently logged in.
+Last 10 User Logins:
+amish    pts/1                         Tue Aug 18 19:06   still logged in
+reboot   system boot  6.18.33.2-micros Tue Aug 18 19:06   still running
+amish    pts/1                         Mon Aug 17 02:43 - down   (00:07)
+reboot   system boot  6.18.33.2-micros Mon Aug 17 02:43 - 02:51  (00:07)
+amish    pts/1                         Mon Aug 17 01:40 - down   (00:06)
+reboot   system boot  6.18.33.2-micros Mon Aug 17 01:40 - 01:47  (00:06)
+amish    pts/1                         Mon Aug 17 01:40 - crash  (00:00)
+reboot   system boot  6.18.33.2-micros Mon Aug 17 01:40 - 01:47  (00:06)
+amish    pts/7        tmux(296679).%0  Sun Aug 16 12:26 - down   (09:20)
+amish    pts/7        tmux(291986).%0  Sun Aug 16 12:08 - 12:23  (00:14)
+Number of Unique Users Who Have Logged In:
+2
+Most Recent Logins:
+amish    pts/1                         Tue Aug 18 19:06   still logged in
+reboot   system boot  6.18.33.2-micros Tue Aug 18 19:06   still running
+amish    pts/1                         Mon Aug 17 02:43 - down   (00:07)
+reboot   system boot  6.18.33.2-micros Mon Aug 17 02:43 - 02:51  (00:07)
+amish    pts/1                         Mon Aug 17 01:40 - down   (00:06)

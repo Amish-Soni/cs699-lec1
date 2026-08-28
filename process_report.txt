@@ -1,0 +1,6 @@
+PROCESS STATUS REPORT
+Process Name: bash
+Status: Process 'bash' is running.
+PID        CPU%     MEM%
+    409 bash             0.0  0.0
+    477 bash             0.0  0.0
