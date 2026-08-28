@@ -1,1 +1,3 @@
+This is notes.txt after merging both the branch versiions
 The project is maintained using Git version control.
+We also learned about Git branches and version control.

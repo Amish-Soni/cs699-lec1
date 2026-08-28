@@ -1,0 +1,2 @@
+This project contains the data and text files created during SW Lab work.
+Git is being used to track the development of this project.
